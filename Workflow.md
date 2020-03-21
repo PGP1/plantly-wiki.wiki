@@ -4,7 +4,7 @@
 
 Branch name will be associated with an issue number.
 
-- Example: `5_Setup_raspberry_pi`
+- Example: `5_Setup-raspberry-pi`
 
 This is linked to issue number `5` with the branch name `Setup Raspberry Pi`
 
