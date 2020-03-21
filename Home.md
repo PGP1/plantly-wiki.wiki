@@ -1,3 +1,3 @@
 # Wiki
 
-- [Workflow](/workflow)
+- [Workflow](./workflow)
