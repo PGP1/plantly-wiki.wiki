@@ -1,5 +1,3 @@
-# Getting started
-
 This is the step by step how to get started with Plantly.
 
 1. 
